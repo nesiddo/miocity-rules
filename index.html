@@ -326,9 +326,9 @@
   .heistcard ul{ margin:0; padding-left:16px; font-size:14px; color:var(--text-secondary); line-height:1.55; display:flex; flex-direction:column; gap:4px;}
 
   /* map images */
-  .mapgrid{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px; align-items:start; }
+  .mapgrid{ column-count:2; column-gap:12px; }
   .mapfig{
-    margin:0; background:var(--panel); border:1px solid var(--line-soft);
+    margin:0 0 12px; break-inside:avoid; background:var(--panel); border:1px solid var(--line-soft);
     border-radius:var(--radius); overflow:hidden; transition: border-color .15s ease;
   }
   .mapfig:hover{ border-color: var(--tc, var(--accent)); }
